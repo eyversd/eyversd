@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="./assets/portada-zh.png" alt="eyversd" width="900">
+  <a href="https://eyver.my/"><img src="./assets/eyversd.png" alt="eyversd" width="112"></a>
 </p>
 
-<p><samp>前端工程师&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>开源贡献者</b></samp></p>
+<p align="center"><samp>前端工程师&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>开源贡献者</b></samp></p>
 
 <br>
 
@@ -28,10 +28,6 @@
 </samp></p>
 
 <br>
-
-<p align="center">
-  <img src="./assets/marca-paleta-zh.png" alt="eyversd: 品牌" width="900">
-</p>
 
 <p align="center"><sub><samp><a href="https://github.com/eyversd/eyversd.github.io/blob/main/marca/manual/manual-zh.pdf"><b>品牌手册 (PDF)</b></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/eyversd/eyversd.github.io/tree/main/marca/logo"><b>标志</b></a></samp></sub></p>
 

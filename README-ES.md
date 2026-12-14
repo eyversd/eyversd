@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="./assets/portada-es.png" alt="eyversd" width="900">
+  <a href="https://eyver.my/"><img src="./assets/eyversd.png" alt="eyversd" width="112"></a>
 </p>
 
-<p><samp>INGENIERO FRONTEND&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>CÓDIGO ABIERTO</b></samp></p>
+<p align="center"><samp>INGENIERO FRONTEND&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>CÓDIGO ABIERTO</b></samp></p>
 
 <br>
 
@@ -29,10 +29,6 @@ abierto&nbsp;con&nbsp;las&nbsp;que&nbsp;trabajo.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&n
 </samp></p>
 
 <br>
-
-<p align="center">
-  <img src="./assets/marca-paleta-es.png" alt="eyversd: Marca" width="900">
-</p>
 
 <p align="center"><sub><samp><a href="https://github.com/eyversd/eyversd.github.io/blob/main/marca/manual/manual-es.pdf"><b>MANUAL DE MARCA (PDF)</b></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/eyversd/eyversd.github.io/tree/main/marca/logo"><b>LOGOS</b></a></samp></sub></p>
 

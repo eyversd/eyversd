@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="./assets/portada-en.png" alt="eyversd" width="900">
+  <a href="https://eyver.my/"><img src="./assets/eyversd.png" alt="eyversd" width="112"></a>
 </p>
 
-<p><samp>FRONTEND ENGINEER&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>OPEN SOURCE CONTRIBUTOR</b></samp></p>
+<p align="center"><samp>FRONTEND ENGINEER&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>OPEN SOURCE CONTRIBUTOR</b></samp></p>
 
 <br>
 
@@ -29,10 +29,6 @@ build&nbsp;with.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbs
 </samp></p>
 
 <br>
-
-<p align="center">
-  <img src="./assets/marca-paleta-en.png" alt="eyversd: Brand" width="900">
-</p>
 
 <p align="center"><sub><samp><a href="https://github.com/eyversd/eyversd.github.io/blob/main/marca/manual/manual-en.pdf"><b>BRAND GUIDELINES (PDF)</b></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/eyversd/eyversd.github.io/tree/main/marca/logo"><b>LOGOS</b></a></samp></sub></p>
 
