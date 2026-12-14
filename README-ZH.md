@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://eyver.my/"><img src="./assets/eyversd.png" alt="eyversd" width="112"></a>
+  <img src="./.github/banner-zh.png" alt="eyversd" width="100%">
 </p>
 
 <p align="center"><samp>前端工程师&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>开源贡献者</b></samp></p>
